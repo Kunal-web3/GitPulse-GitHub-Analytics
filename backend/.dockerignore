@@ -1,0 +1,18 @@
+# Secrets never go into an image layer. Render/compose inject them at runtime.
+.env
+.env.*
+!.env.example
+
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Not needed at runtime
+Dockerfile
+.dockerignore
+*.md
+
+# Tests and dev requirements are not needed in the runtime image
+tests/
+requirements-dev.txt
